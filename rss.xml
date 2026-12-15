@@ -10,10 +10,93 @@
         </author>
         <description>正踏上創意與每天汲取知識的軟體工程師求職之路，並多方學習前後端知識</description>
         <language>zh-TW</language>
-        <pubDate>Sun, 18 Oct 2026 21:30:00 +0800</pubDate>
-        <lastBuildDate>Sun, 18 Oct 2026 21:30:00 +0800</lastBuildDate>
+        <pubDate>Tue, 15 Dec 2026 21:00:00 +0800</pubDate>
+        <lastBuildDate>Tue, 15 Dec 2026 21:00:00 +0800</lastBuildDate>
         <category term="後端" />
         <category term="資料庫" />
+        <item>
+            <guid isPermalink="true">https://xiaoxiatian2.github.io/20261215/aws-live-class-review/</guid>
+            <title>2026六角學院 AWS 直播班心得分享</title>
+            <link>https://xiaoxiatian2.github.io/20261215/aws-live-class-review/</link>
+            <category term="六角學院" scheme="https://xiaoxiatian2.github.io/categories/hexschool/" />
+            <category term="個人" scheme="https://xiaoxiatian2.github.io/tags/%E5%80%8B%E4%BA%BA/" />
+            <category term="經驗" scheme="https://xiaoxiatian2.github.io/tags/%E7%B6%93%E9%A9%97/" />
+            <category term="hexschool" scheme="https://xiaoxiatian2.github.io/tags/hexschool/" />
+            <category term="AWS" scheme="https://xiaoxiatian2.github.io/tags/AWS/" />
+            <pubDate>Tue, 15 Dec 2026 21:00:00 +0800</pubDate>
+            <description><![CDATA[ &lt;h2 id=&#34;當初為什麼報名這堂課&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#當初為什麼報名這堂課&#34;&gt;#&lt;/a&gt; 當初為什麼報名這堂課？&lt;/h2&gt;
+&lt;p&gt;之前在六角參加過工程師體驗營、後端資料庫體驗營，前端、後端、資料庫都摸過一輪，但每次做完專案都卡在同一個地方：&lt;strong&gt;程式寫好了，然後呢？&lt;/strong&gt; 要怎麼把它放到網路上、讓別人真的用得到，一直是我不熟悉的。&lt;/p&gt;
+&lt;p&gt;另一方面，工作上也會使用到 GCP 等雲端平台，看到 IAM、Role、Instance 這些名詞都不清楚，只能照著別人的設定改。為了想了解更多關於雲端的知識，因此參與了本次的課程。&lt;/p&gt;
+&lt;h2 id=&#34;第一週-~-最後一週的學習過程&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#第一週-~-最後一週的學習過程&#34;&gt;#&lt;/a&gt; 第一週～最後一週的學習過程&lt;/h2&gt;
+&lt;p&gt;整堂課共十二堂，從創建帳戶開始，學習到能把容器化的服務部署上線並做監控：&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;階段&lt;/th&gt;
+&lt;th&gt;課程&lt;/th&gt;
+&lt;th&gt;重點&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;打地基&lt;/td&gt;
+&lt;td&gt;第一堂：AWS 入門與帳戶管理&lt;br&gt;第二堂：IAM 身份與權限管理&lt;/td&gt;
+&lt;td&gt;帳戶安全、不使用 root 操作、最小權限原則&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;網路&lt;/td&gt;
+&lt;td&gt;第三堂：VPC 網路架構&lt;br&gt;第四堂：VPC 網路安全&lt;/td&gt;
+&lt;td&gt;子網路、路由表、Internet Gateway、Security Group 與 NACL&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;運算與儲存&lt;/td&gt;
+&lt;td&gt;第五堂：EC2 運算服務基礎&lt;br&gt;第六堂：S3 物件儲存&lt;br&gt;第七堂：RDS 關聯式資料庫&lt;/td&gt;
+&lt;td&gt;開機器、存檔案、放資料庫，一個服務該有的三大件&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;周邊服務&lt;/td&gt;
+&lt;td&gt;第八堂：SES 郵件服務&lt;br&gt;第九堂：ECR 容器映像庫&lt;/td&gt;
+&lt;td&gt;寄信、存放 Docker image&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;部署上線&lt;/td&gt;
+&lt;td&gt;第十堂：容器化部署&lt;br&gt;第十一堂：Nginx 反向代理&lt;br&gt;第十二堂：CloudWatch 與最終任務&lt;/td&gt;
+&lt;td&gt;把服務跑起來、接上網域、看 log 與監控&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h3 id=&#34;最大的收穫&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#最大的收穫&#34;&gt;#&lt;/a&gt; 最大的收穫&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;最大的收穫是終於把「一個服務從無到有上線」的完整流程串起來了。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;以前看 AWS 的服務列表密密麻麻的選項以及多組設定，完全是看不過來，上完課之後比較能理解每個服務在整體架構裡扮演的角色：VPC 是地基、EC2 是房子、RDS 和 S3 是倉庫、Nginx 是門口的接待、CloudWatch 是監視器。知道它們之間的關係後，再回頭看工作上的設定，終於看得懂當初為什麼要這樣配。&lt;/p&gt;
+&lt;p&gt;另一個收穫是&lt;strong&gt;權限和網路安全的觀念&lt;/strong&gt;。前幾堂 IAM 和 VPC 安全的內容一開始覺得很抽象，但到了後面部署時，連不上資料庫、EC2 拉不到 ECR 的 image，十之八九都是使用者權限或 Security Group 沒設好，這時候才真正體會前面基礎設定的重要性。&lt;/p&gt;
+&lt;h2 id=&#34;最喜歡直播班的哪些活動&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#最喜歡直播班的哪些活動&#34;&gt;#&lt;/a&gt; 最喜歡直播班的哪些活動？&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;直播講解與即時問答&lt;/strong&gt;
+&lt;ul&gt;
+&lt;li&gt;老師直接在直接講解作業的流程以及一些問題，加上在 AWS Console 上操作，比看文件清楚很多，有問題也可以當下發問，不用自己卡好幾天。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;每週任務實作&lt;/strong&gt;
+&lt;ul&gt;
+&lt;li&gt;每堂課後都有任務，逼自己把當週的服務實際動手做一遍。看懂和做得出來真的是兩回事，很多細節是自己沒注意到，反而更能印象深刻。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&#34;如果時光能倒流會希望自己再次注意哪些細節&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#如果時光能倒流會希望自己再次注意哪些細節&#34;&gt;#&lt;/a&gt; 如果時光能倒流，會希望自己再次注意哪些細節？&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;用完的資源記得關&lt;/strong&gt;：EC2、RDS、NAT Gateway 開著沒關，帳單會默默長大 QQ，建議一開始就設定預算警示。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;網路觀念先打穩&lt;/strong&gt;：第三、四堂的 VPC 內容建議多花時間搞懂每一種設定的用途，後面幾乎每一堂都會用到。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;邊做邊記筆記&lt;/strong&gt;：每個服務的設定步驟和踩過的坑當下就記下來，最終任務要把所有東西串起來時會輕鬆很多。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;對課程的建議或鼓勵&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#對課程的建議或鼓勵&#34;&gt;#&lt;/a&gt; 對課程的建議或鼓勵&lt;/h2&gt;
+&lt;p&gt;課程的編排從基礎服務一路堆疊到最終部署，每一堂都是下一堂的基礎，循序漸進的安排很適合像我這樣沒有系統性學過雲端的人。謝謝老師和助教這段時間的帶領與解答，也謝謝社群裡一起努力的同學們！&lt;/p&gt;
+&lt;h2 id=&#34;給想入坑的新同學一些勉勵的話&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#給想入坑的新同學一些勉勵的話&#34;&gt;#&lt;/a&gt; 給想入坑的新同學一些勉勵的話&lt;/h2&gt;
+&lt;p&gt;AWS 的服務很多，一開始會覺得很陌生，名詞也多到記不完，這很正常。不用急著全部背起來，&lt;strong&gt;跟著每週任務實際動手做&lt;/strong&gt;，做久了自然就會串起來。&lt;br /&gt;
+如果你跟我一樣，會寫程式但不知道怎麼把它放上線，這堂課很容易入門。最後一堂看到自己的服務真的跑在雲端上，那份成就感是很值得的！&lt;/p&gt;
+ ]]></description>
+        </item>
         <item>
             <guid isPermalink="true">https://xiaoxiatian2.github.io/20261018/csharp/csharp-course-review/</guid>
             <title>C# 課程實作總整理：8 個練習專案的知識地圖</title>
@@ -669,9 +752,9 @@
             <category term="C#" scheme="https://xiaoxiatian2.github.io/categories/csharp/" />
             <category term="專案實作" scheme="https://xiaoxiatian2.github.io/categories/csharp/projects/" />
             <category term="C#" scheme="https://xiaoxiatian2.github.io/tags/csharp/" />
+            <category term="設計模式" scheme="https://xiaoxiatian2.github.io/tags/%E8%A8%AD%E8%A8%88%E6%A8%A1%E5%BC%8F/" />
             <category term="LINQ" scheme="https://xiaoxiatian2.github.io/tags/LINQ/" />
             <category term="反射" scheme="https://xiaoxiatian2.github.io/tags/%E5%8F%8D%E5%B0%84/" />
-            <category term="設計模式" scheme="https://xiaoxiatian2.github.io/tags/%E8%A8%AD%E8%A8%88%E6%A8%A1%E5%BC%8F/" />
             <category term="WinForms" scheme="https://xiaoxiatian2.github.io/tags/WinForms/" />
             <category term="專案實作" scheme="https://xiaoxiatian2.github.io/tags/%E5%B0%88%E6%A1%88%E5%AF%A6%E4%BD%9C/" />
             <pubDate>Sun, 18 Oct 2026 21:00:00 +0800</pubDate>
@@ -967,8 +1050,8 @@
             <category term="C#" scheme="https://xiaoxiatian2.github.io/categories/csharp/" />
             <category term="設計模式" scheme="https://xiaoxiatian2.github.io/categories/csharp/design-pattern/" />
             <category term="C#" scheme="https://xiaoxiatian2.github.io/tags/csharp/" />
-            <category term="泛型" scheme="https://xiaoxiatian2.github.io/tags/%E6%B3%9B%E5%9E%8B/" />
             <category term="設計模式" scheme="https://xiaoxiatian2.github.io/tags/%E8%A8%AD%E8%A8%88%E6%A8%A1%E5%BC%8F/" />
+            <category term="泛型" scheme="https://xiaoxiatian2.github.io/tags/%E6%B3%9B%E5%9E%8B/" />
             <category term="委派" scheme="https://xiaoxiatian2.github.io/tags/%E5%A7%94%E6%B4%BE/" />
             <pubDate>Sun, 18 Oct 2026 20:30:00 +0800</pubDate>
             <description><![CDATA[ &lt;p&gt;這篇整理委派、事件與觀察者模式的練習。從最經典的「報社與訂戶」寫起，接著用  &lt;code&gt;Action&amp;lt;T&amp;gt;&lt;/code&gt;  把它簡化，最後仿照 Reactive Extensions（Rx）的介面，自己做一個迷你版的 Subject 與 Subscription。&lt;/p&gt;
@@ -1032,9 +1115,9 @@
             <category term="C#" scheme="https://xiaoxiatian2.github.io/categories/csharp/" />
             <category term="資料結構" scheme="https://xiaoxiatian2.github.io/categories/csharp/data-structure/" />
             <category term="C#" scheme="https://xiaoxiatian2.github.io/tags/csharp/" />
-            <category term="泛型" scheme="https://xiaoxiatian2.github.io/tags/%E6%B3%9B%E5%9E%8B/" />
             <category term="學習筆記" scheme="https://xiaoxiatian2.github.io/tags/%E5%AD%B8%E7%BF%92%E7%AD%86%E8%A8%98/" />
             <category term="資料結構" scheme="https://xiaoxiatian2.github.io/tags/%E8%B3%87%E6%96%99%E7%B5%90%E6%A7%8B/" />
+            <category term="泛型" scheme="https://xiaoxiatian2.github.io/tags/%E6%B3%9B%E5%9E%8B/" />
             <pubDate>Sun, 18 Oct 2026 20:20:00 +0800</pubDate>
             <description><![CDATA[ &lt;p&gt;這篇回顧課程中「自己造輪子」的資料結構練習：不用  &lt;code&gt;List&amp;lt;T&amp;gt;&lt;/code&gt; 、 &lt;code&gt;Dictionary&amp;lt;TKey, TValue&amp;gt;&lt;/code&gt; ，從節點開始自己寫鏈結串列、二元搜尋樹和雜湊表，再替它們實作迭代器，讓  &lt;code&gt;foreach&lt;/code&gt;  可以直接走訪。&lt;/p&gt;
 &lt;span id=&#34;more&#34;&gt;&lt;/span&gt;
@@ -1126,8 +1209,8 @@
             <category term="C#" scheme="https://xiaoxiatian2.github.io/categories/csharp/" />
             <category term="專案實作" scheme="https://xiaoxiatian2.github.io/categories/csharp/projects/" />
             <category term="C#" scheme="https://xiaoxiatian2.github.io/tags/csharp/" />
-            <category term="反射" scheme="https://xiaoxiatian2.github.io/tags/%E5%8F%8D%E5%B0%84/" />
             <category term="設計模式" scheme="https://xiaoxiatian2.github.io/tags/%E8%A8%AD%E8%A8%88%E6%A8%A1%E5%BC%8F/" />
+            <category term="反射" scheme="https://xiaoxiatian2.github.io/tags/%E5%8F%8D%E5%B0%84/" />
             <category term="WinForms" scheme="https://xiaoxiatian2.github.io/tags/WinForms/" />
             <category term="專案實作" scheme="https://xiaoxiatian2.github.io/tags/%E5%B0%88%E6%A1%88%E5%AF%A6%E4%BD%9C/" />
             <pubDate>Sun, 18 Oct 2026 20:10:00 +0800</pubDate>

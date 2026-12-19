@@ -1,7 +1,7 @@
 ---
 title: 【C# 實作 08】ParallelProcessing：千萬筆 CSV 平行讀寫實驗
 date: 2026-10-18 21:20:00
-updated: 2026-10-18 21:20:00
+updated: 2026-12-19 10:40:00
 cover: assets/csharp-cover.jpg
 categories:
   - C#
@@ -12,7 +12,7 @@ tags:
   - LINQ
 ---
 
-系列的最後一篇是一個效能實驗：把千萬筆以上的 CSV 分批讀出再寫回，比較循序處理、`Task.Run`、`Parallel.For`、加不加 lock，以及不同批次大小的差異。程式不長，重點在實驗設計與數據。
+這篇是一個效能實驗：把千萬筆以上的 CSV 分批讀出再寫回，比較循序處理、`Task.Run`、`Parallel.For`、加不加 lock，以及不同批次大小的差異。程式不長，重點在實驗設計與數據。
 
 <!-- more -->
 
@@ -240,9 +240,10 @@ Parallel.For・lock 組加大筆數後的結果（節錄）：
 
 這個實驗讓我實際摸到 `Task.Run`、`Task.WhenAll`、閉包陷阱、`Parallel.For` 與 `MaxDegreeOfParallelism`，以及 `lock` 和 `Mutex` 的差別。從 Task 版本改成 Parallel.For，程式變短、少了閉包陷阱，速度和記憶體用量也都更好。也體會到「量測方式」本身就會影響結論：計時從哪裡開始、取中位數還是加總、單位標示是否正確，都會改變數據的意義。以後做效能比較，我會把每一組的實驗程式、量測定義和資料產生方式一起記下來，讓結果可以被重現。
 
-這也是 C# 實作系列的最後一篇，感謝看到這裡。
+這個實驗後來還有延伸：下一篇整理 CSV 函式庫本身的優化，再下一篇把同樣的實驗搬到 .NET 8。
 
 ---
 
 - 系列目錄：{% post_link csharp/csharp-course-review 'C# 課程實作總整理' %}
 - 上一篇：{% post_link csharp/basics/automapper '【C# 實作 07】AutoMapper' %}
+- 下一篇：{% post_link csharp/basics/csv-library '【C# 實作 09】CSV' %}
